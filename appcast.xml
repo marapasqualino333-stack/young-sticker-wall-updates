@@ -6,6 +6,24 @@
     <description>Young 贴纸乐园 最新版本</description>
     <language>zh-cn</language>
     <item>
+      <title>1.0.2</title>
+      <pubDate>Thu, 03 Dec 2026 19:21:17 +0800</pubDate>
+      <sparkle:version>102</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[修复「检查更新」下载失败：主地址改用国内可达的 CDN，5 个下载地址自动切换、支持断点续传，并新增下载进度显示。]]></description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.2/YoungStickerWall-1.0.2.zip"
+                 length="8256449" type="application/octet-stream"
+                 sparkle:edSignature="zUA/kldDqr5KiOXpLOP/sIQZ2qbaC7h35qDQrWMdE5xWhxU9L+A+GzXb9pvt3bruRJqzHjgGAtNV6Y8kAUPbDQ=="/>
+      <otaMirrors>
+        <otaUrl>https://cdn.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+        <otaUrl>https://gcore.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+        <otaUrl>https://raw.githubusercontent.com/marapasqualino333-stack/young-sticker-wall-updates/main/releases/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+        <otaUrl>https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+        <otaUrl>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+      </otaMirrors>
+    </item>
+<item>
       <title>1.0.1</title>
       <pubDate>Thu, 03 Dec 2026 18:34:49 +0800</pubDate>
       <sparkle:version>101</sparkle:version>
