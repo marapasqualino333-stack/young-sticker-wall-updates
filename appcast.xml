@@ -7,14 +7,14 @@
     <language>zh-cn</language>
     <item>
       <title>1.0.3</title>
-      <pubDate>Thu, 03 Dec 2026 19:51:54 +0800</pubDate>
+      <pubDate>Thu, 03 Dec 2026 20:00:35 +0800</pubDate>
       <sparkle:version>103</sparkle:version>
       <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[修复检查更新失败：更新清单改走实时地址，下载主源改用国内 CDN，支持 5 个地址自动切换、断点续传与进度显示。]]></description>
       <enclosure url="https://cdn.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.3/YoungStickerWall-1.0.3.zip"
                  length="8257795" type="application/octet-stream"
-                 sparkle:edSignature="L0FGYXOPrFLu8xSjAIuFFfUIqSPRaUOfYYarzOtkhd0PJURO8WDYhFrRH/mA+yqFDJdalpHwWkfk5HemtPlSAA=="/>
+                 sparkle:edSignature="warGyw7dgHpLEDRQ5A9KLpaV+LLb9BxLUpHqjbZJcLtdC+EWdmGQs0P34RQoATb2pvsNG7Y53kksNltVIOgSAQ=="/>
       <otaMirrors>
         <otaUrl>https://cdn.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
         <otaUrl>https://gcore.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
