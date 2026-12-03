@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Young 贴纸乐园 更新</title>
+    <link>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases</link>
+    <description>Young 贴纸乐园 最新版本</description>
+    <language>zh-cn</language>
+    <item>
+      <title>1.0.1</title>
+      <pubDate>Thu, 03 Dec 2026 18:34:49 +0800</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[首次 OTA 链路验证版：新增菜单栏「检查更新…」与自动更新能力（功能与 1.0.0 一致）]]></description>
+      <enclosure url="https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.1/YoungStickerWall-1.0.1.zip"
+                 length="8233018" type="application/octet-stream"
+                 sparkle:edSignature="KlcF7cNcohEVlJZQIOur4NgRwTfk4LRbim9YmRG7GoK6TdnRqnclnx24cVHEYNmaS2+Juw2F6sEdtlXONk3pAA=="/>
+    </item>
+  </channel>
+</rss>
