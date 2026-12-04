@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Young 贴纸乐园 Windows 更新</title>
+    <link>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases</link>
+    <description>Young 贴纸乐园 Windows 最新版</description>
+    <language>zh-cn</language>
+    <item>
+      <title>Windows 1.0.0</title>
+      <pubDate>Fri, 04 Dec 2026 12:47:32 +0800</pubDate>
+      <sparkle:version>100</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
+      <description><![CDATA[首个 Windows 版：500 张贴纸内置、小羊托盘、桌面壁纸、WebView2 自动安装、App 内 OTA 更新。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip" length="75127619" type="application/octet-stream"
+                 sparkle:edSignature="gk5V+g7qVZwpUpYvXNOMWED2oXNGdY65OYt27sewz2fhP2cr1qJX+ZRw2dUDAlFyjEI9z4TktYhHqEZJIvy8AA=="/>
+      <otaMirrors>
+        <otaUrl>https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip</otaUrl>
+        <otaUrl>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip</otaUrl>
+      </otaMirrors>
+    </item>
+  </channel>
+</rss>
