@@ -6,6 +6,24 @@
     <description>Young 贴纸乐园 最新版本</description>
     <language>zh-cn</language>
     <item>
+      <title>1.0.4</title>
+      <pubDate>Fri, 04 Dec 2026 18:17:32 +0800</pubDate>
+      <sparkle:version>104</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[默认桌面无贴纸，自己挑选；恢复推荐改为20张；默认开机自启（菜单栏可取消）。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.4/YoungStickerWall-1.0.4.zip"
+                 length="8258854" type="application/octet-stream"
+                 sparkle:edSignature="sv65iMSiBC5NHynNcAHKfQ+5nn9B9TWHaLHIhqCtYiWFT2Hmp1y3MoSQkA0sw8gcrsPtmh50avM8Tsn2futDAA=="/>
+      <otaMirrors>
+        <otaUrl>https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+        <otaUrl>https://cdn.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+        <otaUrl>https://gcore.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+        <otaUrl>https://ghfast.top/https://raw.githubusercontent.com/marapasqualino333-stack/young-sticker-wall-updates/main/releases/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+        <otaUrl>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+      </otaMirrors>
+    </item>
+<item>
       <title>1.0.3</title>
       <pubDate>Thu, 03 Dec 2026 20:10:29 +0800</pubDate>
       <sparkle:version>103</sparkle:version>
