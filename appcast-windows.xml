@@ -7,13 +7,13 @@
     <language>zh-cn</language>
     <item>
       <title>Windows 1.0.0</title>
-      <pubDate>Fri, 04 Dec 2026 12:47:32 +0800</pubDate>
+      <pubDate>Fri, 04 Dec 2026 15:23:19 +0800</pubDate>
       <sparkle:version>100</sparkle:version>
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
-      <description><![CDATA[首个 Windows 版：500 张贴纸内置、小羊托盘、桌面壁纸、WebView2 自动安装、App 内 OTA 更新。]]></description>
-      <enclosure url="https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip" length="75127619" type="application/octet-stream"
-                 sparkle:edSignature="gk5V+g7qVZwpUpYvXNOMWED2oXNGdY65OYt27sewz2fhP2cr1qJX+ZRw2dUDAlFyjEI9z4TktYhHqEZJIvy8AA=="/>
+      <description><![CDATA[Windows 修复版：隐藏 Mac 假标题栏、修复贴纸格子不显示。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip" length="75125215" type="application/octet-stream"
+                 sparkle:edSignature="I4Q91FhAPkstUTlVZ/t1fCiPa2os6n1PdCxTkzGa8mpAgM/cG5FzPn562FjfeZ0ykYwSMs5eAosZEXGRtmboAw=="/>
       <otaMirrors>
         <otaUrl>https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip</otaUrl>
         <otaUrl>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip</otaUrl>
