@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Young 贴纸乐园 Windows 更新</title>
-    <link>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases</link>
+    <link>https://github.com/eason6935-bit/young-sticker-wall-updates/releases</link>
     <description>Young 贴纸乐园 Windows 最新版</description>
     <language>zh-cn</language>
     <item>
@@ -12,11 +12,11 @@
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
       <description><![CDATA[Windows 修复版：隐藏 Mac 假标题栏、修复贴纸格子不显示。]]></description>
-      <enclosure url="https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip" length="75125215" type="application/octet-stream"
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip" length="75125215" type="application/octet-stream"
                  sparkle:edSignature="I4Q91FhAPkstUTlVZ/t1fCiPa2os6n1PdCxTkzGa8mpAgM/cG5FzPn562FjfeZ0ykYwSMs5eAosZEXGRtmboAw=="/>
       <otaMirrors>
-        <otaUrl>https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip</otaUrl>
-        <otaUrl>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip</otaUrl>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.0/YoungStickerWall-Windows-1.0.0.zip</otaUrl>
       </otaMirrors>
     </item>
   </channel>

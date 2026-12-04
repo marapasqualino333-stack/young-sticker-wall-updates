@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Young 贴纸乐园 更新</title>
-    <link>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases</link>
+    <link>https://github.com/eason6935-bit/young-sticker-wall-updates/releases</link>
     <description>Young 贴纸乐园 最新版本</description>
     <language>zh-cn</language>
     <item>
@@ -12,15 +12,15 @@
       <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[默认桌面无贴纸，自己挑选；恢复推荐改为20张；默认开机自启（菜单栏可取消）。]]></description>
-      <enclosure url="https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.4/YoungStickerWall-1.0.4.zip"
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.4/YoungStickerWall-1.0.4.zip"
                  length="8258854" type="application/octet-stream"
                  sparkle:edSignature="9RSf4vO/dikXGHT3BuRL5jP6gnvv3qK7zx0r9B9HNIHxxA8PBoEmRbIwpF8YeLLpYSIwjRB+uiUPca+fGZ75DA=="/>
       <otaMirrors>
-        <otaUrl>https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
-        <otaUrl>https://cdn.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
-        <otaUrl>https://gcore.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
-        <otaUrl>https://ghfast.top/https://raw.githubusercontent.com/marapasqualino333-stack/young-sticker-wall-updates/main/releases/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
-        <otaUrl>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+        <otaUrl>https://cdn.jsdelivr.net/gh/eason6935-bit/young-sticker-wall-updates@main/releases/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+        <otaUrl>https://gcore.jsdelivr.net/gh/eason6935-bit/young-sticker-wall-updates@main/releases/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+        <otaUrl>https://ghfast.top/https://raw.githubusercontent.com/eason6935-bit/young-sticker-wall-updates/main/releases/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.4/YoungStickerWall-1.0.4.zip</otaUrl>
       </otaMirrors>
     </item>
 <item>
@@ -30,15 +30,15 @@
       <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[修复检查更新失败：更新清单改走实时地址，下载主源改用国内 CDN，支持 5 个地址自动切换、断点续传与进度显示。]]></description>
-      <enclosure url="https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.3/YoungStickerWall-1.0.3.zip"
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.3/YoungStickerWall-1.0.3.zip"
                  length="8257795" type="application/octet-stream"
                  sparkle:edSignature="warGyw7dgHpLEDRQ5A9KLpaV+LLb9BxLUpHqjbZJcLtdC+EWdmGQs0P34RQoATb2pvsNG7Y53kksNltVIOgSAQ=="/>
       <otaMirrors>
-        <otaUrl>https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
-        <otaUrl>https://cdn.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
-        <otaUrl>https://gcore.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
-        <otaUrl>https://ghfast.top/https://raw.githubusercontent.com/marapasqualino333-stack/young-sticker-wall-updates/main/releases/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
-        <otaUrl>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
+        <otaUrl>https://cdn.jsdelivr.net/gh/eason6935-bit/young-sticker-wall-updates@main/releases/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
+        <otaUrl>https://gcore.jsdelivr.net/gh/eason6935-bit/young-sticker-wall-updates@main/releases/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
+        <otaUrl>https://ghfast.top/https://raw.githubusercontent.com/eason6935-bit/young-sticker-wall-updates/main/releases/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.3/YoungStickerWall-1.0.3.zip</otaUrl>
       </otaMirrors>
     </item>
 <item>
@@ -48,15 +48,15 @@
       <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[修复「检查更新」下载失败：主地址改用国内可达的 CDN，5 个下载地址自动切换、支持断点续传，并新增下载进度显示。]]></description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.2/YoungStickerWall-1.0.2.zip"
+      <enclosure url="https://cdn.jsdelivr.net/gh/eason6935-bit/young-sticker-wall-updates@main/releases/v1.0.2/YoungStickerWall-1.0.2.zip"
                  length="8256449" type="application/octet-stream"
                  sparkle:edSignature="qN5WHXZlXKPUNAlt22deLoIxP6viQGVYFoskodEjqOCjFwQUr1l/ZUbZtpOGo+zDs02zrdyO+smQilacJCZCBg=="/>
       <otaMirrors>
-        <otaUrl>https://cdn.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
-        <otaUrl>https://gcore.jsdelivr.net/gh/marapasqualino333-stack/young-sticker-wall-updates@main/releases/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
-        <otaUrl>https://raw.githubusercontent.com/marapasqualino333-stack/young-sticker-wall-updates/main/releases/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
-        <otaUrl>https://ghfast.top/https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
-        <otaUrl>https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+        <otaUrl>https://cdn.jsdelivr.net/gh/eason6935-bit/young-sticker-wall-updates@main/releases/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+        <otaUrl>https://gcore.jsdelivr.net/gh/eason6935-bit/young-sticker-wall-updates@main/releases/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+        <otaUrl>https://raw.githubusercontent.com/eason6935-bit/young-sticker-wall-updates/main/releases/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.2/YoungStickerWall-1.0.2.zip</otaUrl>
       </otaMirrors>
     </item>
 <item>
@@ -66,7 +66,7 @@
       <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[首次 OTA 链路验证版：新增菜单栏「检查更新…」与自动更新能力（功能与 1.0.0 一致）]]></description>
-      <enclosure url="https://github.com/marapasqualino333-stack/young-sticker-wall-updates/releases/download/v1.0.1/YoungStickerWall-1.0.1.zip"
+      <enclosure url="https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.1/YoungStickerWall-1.0.1.zip"
                  length="8233018" type="application/octet-stream"
                  sparkle:edSignature="KlcF7cNcohEVlJZQIOur4NgRwTfk4LRbim9YmRG7GoK6TdnRqnclnx24cVHEYNmaS2+Juw2F6sEdtlXONk3pAA=="/>
     </item>
